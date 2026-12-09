@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Pedro Cardenal — Portfolio</title>
+<meta name="description" content="Portfolio de Juan Pedro Cardenal, estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el IES Albarregas. FP Dual en Plexus Tech (Mérida).">
+<meta name="author" content="Juan Pedro Cardenal">
+<meta name="theme-color" content="#0E0E10">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cardenal.dev/">
+<meta property="og:title" content="Juan Pedro Cardenal — Portfolio">
+<meta property="og:description" content="Estudiante de 2º de DAM en el IES Albarregas. FP Dual en Plexus Tech (Mérida, Extremadura).">
+<meta property="og:locale" content="es_ES">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230E0E10'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='60' fill='%23EDEDED'%3EJ%3C/text%3E%3Crect x='28' y='80' width='44' height='2' fill='%23C8A96A'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('cardenal-theme')==='light')d.setAttribute('data-theme','light');}catch(e){}})();
+</script>
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">Juan Pedro Cardenal</a>
+    <nav class="nav" aria-label="Principal">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-es="Sobre mí" data-en="About">Sobre mí</a></li>
+        <li><a href="#stack" data-es="Stack" data-en="Stack">Stack</a></li>
+        <li><a href="#path" data-es="Trayectoria" data-en="Journey">Trayectoria</a></li>
+        <li><a href="#projects" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+        <li><a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button id="theme-toggle" class="nav-btn" type="button" aria-label="Cambiar a modo claro">Claro</button>
+        <button id="lang-toggle" class="nav-btn" type="button" aria-label="Switch to English">EN</button>
+        <button id="menu-toggle" class="nav-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== PORTADA ===== -->
+  <section class="hero wrap" id="top">
+    <div class="grid hero-meta">
+      <span class="m1" data-es="Desarrollador en formación" data-en="Developer in training">Desarrollador en formación</span>
+      <span class="m2">Mérida, Extremadura</span>
+      <span class="m3"><span class="dot" aria-hidden="true"></span><span data-es="Disponible desde junio de 2027" data-en="Available from June 2027">Disponible desde junio de 2027</span></span>
+    </div>
+
+    <h1 class="hero-title" id="hero-title">
+      <span class="mask"><span>Juan Pedro</span></span>
+      <span class="mask indent"><span>Cardenal</span></span>
+    </h1>
+
+    <div class="grid hero-foot">
+      <figure class="hero-figure fade">
+        <img src="assets/foto.webp" width="480" height="480" alt="Foto de Juan Pedro Cardenal" data-alt-es="Foto de Juan Pedro Cardenal" data-alt-en="Photo of Juan Pedro Cardenal">
+      </figure>
+      <div class="hero-copy fade">
+        <p data-es="Estudio 2º de Desarrollo de Aplicaciones Multiplataforma en el IES Albarregas. Me interesa entender cómo funciona el software, pieza a pieza, y construirlo con cuidado." data-en="I'm a second-year Multiplatform Application Development student at IES Albarregas. I want to understand how software works, piece by piece, and build it with care.">Estudio 2º de Desarrollo de Aplicaciones Multiplataforma en el IES Albarregas. Me interesa entender cómo funciona el software, pieza a pieza, y construirlo con cuidado.</p>
+        <div class="actions">
+          <a href="#projects" class="btn btn-solid magnetic"><span class="btn-label" data-es="Ver proyectos" data-en="See projects">Ver proyectos</span></a>
+          <!-- Sube CV-Juan-Pedro-Cardenal.pdf en la misma carpeta que este index.html -->
+          <a href="CV-Juan-Pedro-Cardenal.pdf" class="btn magnetic" download><span class="btn-label" data-es="Descargar CV" data-en="Download CV">Descargar CV</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section class="section wrap" id="about">
+    <div class="grid section-top reveal-title">
+      <span class="section-label" data-es="Sobre mí" data-en="About me">Sobre mí</span>
+      <h2 class="section-title">
+        <span class="mask"><span data-es="Aprender construyendo" data-en="Learning by building">Aprender construyendo</span></span>
+        <span class="mask"><span data-es="software real." data-en="real software.">software real.</span></span>
+      </h2>
+    </div>
+    <div class="grid body-grid">
+      <div class="about-text fade">
+        <p data-es="Estudio 2º de DAM en modalidad dual. En primero hice la FP Dual en Plexus Tech, en Mérida, donde me formaron en Spring Boot y Angular y vi de cerca cómo trabaja un equipo ágil." data-en="I'm in my second year of DAM on the dual training track. In my first year I did my FP Dual placement at Plexus Tech in Mérida, where I was trained in Spring Boot and Angular and saw first-hand how an agile team works.">Estudio 2º de DAM en modalidad dual. En primero hice la FP Dual en Plexus Tech, en Mérida, donde me formaron en Spring Boot y Angular y vi de cerca cómo trabaja un equipo ágil.</p>
+        <p data-es="Me gusta escribir código que se entienda y resolver los problemas con calma. Ahora mismo estoy centrado en el desarrollo móvil con Kotlin y KMP. Hablo español como lengua nativa y tengo un B1 de inglés." data-en="I like writing code that's easy to understand and solving problems calmly. Right now I'm focused on mobile development with Kotlin and KMP. Spanish is my native language and I have a B1 level of English.">Me gusta escribir código que se entienda y resolver los problemas con calma. Ahora mismo estoy centrado en el desarrollo móvil con Kotlin y KMP. Hablo español como lengua nativa y tengo un B1 de inglés.</p>
+      </div>
+
+      <div class="counters fade" id="counters">
+        <div class="counter">
+          <span class="counter-num"><span class="count" data-to="2">2</span><sup>º</sup></span>
+          <span class="counter-label" data-es="Curso de DAM, en modalidad dual" data-en="Year of DAM, on the dual track">Curso de DAM, en modalidad dual</span>
+        </div>
+        <div class="counter">
+          <span class="counter-num"><span class="count" data-from="2000" data-to="2027">2027</span></span>
+          <span class="counter-label" data-es="Año en que termino el ciclo" data-en="Year I finish the programme">Año en que termino el ciclo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STACK ===== -->
+  <section class="section wrap" id="stack">
+    <div class="grid section-top reveal-title">
+      <span class="section-label" data-es="Stack" data-en="Stack">Stack</span>
+      <h2 class="section-title">
+        <span class="mask"><span data-es="Herramientas" data-en="Tools">Herramientas</span></span>
+      </h2>
+    </div>
+    <div class="grid body-grid">
+      <div class="stack-col fade">
+        <h3 data-es="Las que uso" data-en="What I use">Las que uso</h3>
+        <ul class="rows">
+          <li><span class="name">Java</span></li>
+          <li><span class="name">SQL</span><span class="note">MySQL</span></li>
+          <li><span class="name">HTML</span></li>
+          <li><span class="name">CSS</span></li>
+          <li><span class="name">JavaScript</span></li>
+          <li><span class="name">Git</span><span class="note">GitHub</span></li>
+        </ul>
+      </div>
+      <div class="stack-col fade">
+        <h3 data-es="Las que aprendo este curso" data-en="What I'm learning this year">Las que aprendo este curso</h3>
+        <ul class="rows">
+          <li><span class="name">Kotlin</span></li>
+          <li><span class="name">KMP</span><span class="note" data-es="Desarrollo móvil" data-en="Mobile development">Desarrollo móvil</span></li>
+          <li><span class="name">Flutter</span></li>
+          <li><span class="name">Python</span></li>
+          <li><span class="name">Spring Boot</span><span class="note" data-es="Visto en la FP Dual" data-en="Seen during FP Dual">Visto en la FP Dual</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAYECTORIA ===== -->
+  <section class="section wrap" id="path">
+    <div class="grid section-top reveal-title">
+      <span class="section-label" data-es="Trayectoria" data-en="Journey">Trayectoria</span>
+      <h2 class="section-title">
+        <span class="mask"><span data-es="De Mérida" data-en="From Mérida">De Mérida</span></span>
+        <span class="mask"><span data-es="a mi primer equipo." data-en="to my first team.">a mi primer equipo.</span></span>
+      </h2>
+    </div>
+    <div class="grid body-grid">
+      <ol class="timeline fade">
+        <li>
+          <span class="tl-date" data-es="Sep. 2025" data-en="Sep 2025">Sep. 2025</span>
+          <div class="tl-main">
+            <h3 data-es="Empiezo el ciclo de DAM" data-en="I start the DAM programme">Empiezo el ciclo de DAM</h3>
+            <p class="where" data-es="IES Albarregas, Mérida. Ciclo Superior en modalidad dual." data-en="IES Albarregas, Mérida. Higher VET diploma on the dual track.">IES Albarregas, Mérida. Ciclo Superior en modalidad dual.</p>
+          </div>
+        </li>
+        <li class="key">
+          <span class="tl-date" data-es="May.–jun. 2026" data-en="May–Jun 2026">May.–jun. 2026</span>
+          <div class="tl-main">
+            <h3 data-es="FP Dual en Plexus Tech" data-en="FP Dual placement at Plexus Tech">FP Dual en Plexus Tech</h3>
+            <p class="where">Mérida, Extremadura</p>
+            <ul>
+              <li data-es="Formación en desarrollo backend con Spring Boot y frontend con Angular." data-en="Training in backend development with Spring Boot and frontend development with Angular.">Formación en desarrollo backend con Spring Boot y frontend con Angular.</li>
+              <li data-es="Conocí las tecnologías y herramientas que usa la empresa en sus proyectos." data-en="Got to know the technologies and tools the company uses in its projects.">Conocí las tecnologías y herramientas que usa la empresa en sus proyectos.</li>
+              <li data-es="Aprendí cómo se organizan y trabajan sus equipos con metodologías ágiles." data-en="Learned how their teams organise and work using agile methodologies.">Aprendí cómo se organizan y trabajan sus equipos con metodologías ágiles.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <span class="tl-date">2026–2027</span>
+          <div class="tl-main">
+            <h3 data-es="Segundo de DAM" data-en="Second year of DAM">Segundo de DAM</h3>
+            <p class="where" data-es="Kotlin y KMP para desarrollo móvil, Flutter, Python y Spring Boot." data-en="Kotlin and KMP for mobile development, Flutter, Python and Spring Boot.">Kotlin y KMP para desarrollo móvil, Flutter, Python y Spring Boot.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-date" data-es="Jun. 2027" data-en="Jun 2027">Jun. 2027</span>
+          <div class="tl-main">
+            <h3 data-es="Busco prácticas o mi primer empleo" data-en="Looking for an internship or my first job">Busco prácticas o mi primer empleo</h3>
+            <p class="where" data-es="Con ganas de unirme a un equipo y seguir aprendiendo en proyectos reales." data-en="Keen to join a team and keep learning on real projects.">Con ganas de unirme a un equipo y seguir aprendiendo en proyectos reales.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS ===== -->
+  <!-- OJO: TaskFlow, BiblioGest y GastoClaro son proyectos DE EJEMPLO. Sustitúyelos por los tuyos antes de publicar.
+       Las imágenes de preview son ilustraciones SVG que están al final de la página (div.preview). Cámbialas por capturas reales cuando las tengas. -->
+  <section class="section wrap" id="projects">
+    <div class="grid section-top reveal-title">
+      <span class="section-label" data-es="Proyectos" data-en="Projects">Proyectos</span>
+      <h2 class="section-title">
+        <span class="mask"><span data-es="Trabajo" data-en="Selected">Trabajo</span></span>
+        <span class="mask"><span data-es="seleccionado." data-en="work.">seleccionado.</span></span>
+      </h2>
+    </div>
+    <div class="grid body-grid">
+      <ul class="projects fade" id="projects-list">
+        <li class="project"><a href="https://github.com/juanpecardenal" target="_blank" rel="noopener" data-preview="0">
+          <span class="p-num">01</span>
+          <span class="p-name">TaskFlow</span>
+          <span class="p-tech">Kotlin, KMP, SQLite</span>
+          <span class="p-year">2026</span>
+        </a></li>
+        <li class="project"><a href="https://github.com/juanpecardenal" target="_blank" rel="noopener" data-preview="1">
+          <span class="p-num">02</span>
+          <span class="p-name">BiblioGest</span>
+          <span class="p-tech">Java, SQL, MySQL</span>
+          <span class="p-year">2026</span>
+        </a></li>
+        <li class="project"><a href="https://github.com/juanpecardenal" target="_blank" rel="noopener" data-preview="2">
+          <span class="p-num">03</span>
+          <span class="p-name">GastoClaro</span>
+          <span class="p-tech">Flutter, Dart</span>
+          <span class="p-year">2026</span>
+        </a></li>
+        <li class="project"><a href="https://github.com/juanpecardenal/cardenal.dev" target="_blank" rel="noopener" data-preview="3">
+          <span class="p-num">04</span>
+          <span class="p-name">cardenal.dev</span>
+          <span class="p-tech">HTML, CSS, JavaScript</span>
+          <span class="p-year">2026</span>
+        </a></li>
+      </ul>
+      <p class="projects-note fade" data-es="Cada proyecto enlaza a su código en GitHub." data-en="Each project links to its code on GitHub.">Cada proyecto enlaza a su código en GitHub.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section wrap" id="contact">
+    <div class="grid section-top reveal-title">
+      <span class="section-label" data-es="Contacto" data-en="Contact">Contacto</span>
+      <h2 class="section-title">
+        <span class="mask"><span data-es="Hablemos." data-en="Let's talk.">Hablemos.</span></span>
+      </h2>
+    </div>
+    <div class="grid body-grid">
+      <a class="contact-mail fade" href="mailto:juanpe@cardenal.dev">juanpe@cardenal.dev</a>
+      <p class="contact-note fade" data-es="Si buscas a alguien para prácticas o un primer empleo a partir de junio de 2027, escríbeme." data-en="If you're looking for someone for an internship or a first job from June 2027, drop me a line.">Si buscas a alguien para prácticas o un primer empleo a partir de junio de 2027, escríbeme.</p>
+      <ul class="contact-list fade">
+        <li><span class="lbl">GitHub</span><a href="https://github.com/juanpecardenal" target="_blank" rel="noopener">github.com/juanpecardenal</a></li>
+        <li><span class="lbl" data-es="Ubicación" data-en="Location">Ubicación</span><span>Mérida, Extremadura</span></li>
+        <li><span class="lbl" data-es="Currículum" data-en="Résumé">Currículum</span><a href="CV-Juan-Pedro-Cardenal.pdf" download data-es="Descargar en PDF" data-en="Download as PDF">Descargar en PDF</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>&copy; <span id="year">2026</span> Juan Pedro Cardenal</span>
+    <span>cardenal.dev</span>
+  </div>
+</footer>
+
+<!-- Preview de proyectos: ilustraciones de ejemplo, en el mismo orden que la lista -->
+<div class="preview" id="preview" aria-hidden="true">
+  <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+    <rect width="360" height="240" fill="#17171a"/>
+    <rect x="132" y="22" width="96" height="196" rx="14" fill="none" stroke="#3b3b42"/>
+    <rect x="144" y="44" width="50" height="5" fill="#EDEDED"/>
+    <g fill="none" stroke="#C8A96A"><rect x="144" y="66" width="9" height="9"/><rect x="144" y="90" width="9" height="9"/><rect x="144" y="114" width="9" height="9"/></g>
+    <path d="M146 70l2.5 2.5 4-5" stroke="#C8A96A" fill="none"/>
+    <g fill="#4a4a52"><rect x="160" y="68" width="52" height="4"/><rect x="160" y="92" width="40" height="4"/><rect x="160" y="116" width="46" height="4"/><rect x="144" y="140" width="68" height="1"/></g>
+    <circle cx="208" cy="196" r="9" fill="#C8A96A"/>
+  </svg>
+  <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+    <rect width="360" height="240" fill="#17171a"/>
+    <rect x="40" y="30" width="280" height="180" fill="none" stroke="#3b3b42"/>
+    <rect x="40" y="30" width="280" height="22" fill="#1f1f24"/>
+    <rect x="54" y="64" width="90" height="6" fill="#EDEDED"/>
+    <g fill="#4a4a52"><rect x="54" y="92" width="70" height="4"/><rect x="150" y="92" width="80" height="4"/><rect x="256" y="92" width="44" height="4"/><rect x="54" y="116" width="58" height="4"/><rect x="150" y="116" width="92" height="4"/><rect x="256" y="116" width="36" height="4"/><rect x="54" y="140" width="76" height="4"/><rect x="150" y="140" width="66" height="4"/><rect x="54" y="164" width="64" height="4"/><rect x="150" y="164" width="84" height="4"/><rect x="256" y="164" width="40" height="4"/></g>
+    <rect x="256" y="140" width="44" height="4" fill="#C8A96A"/>
+    <g fill="#2a2a30"><rect x="54" y="104" width="246" height="1"/><rect x="54" y="128" width="246" height="1"/><rect x="54" y="152" width="246" height="1"/></g>
+  </svg>
+  <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+    <rect width="360" height="240" fill="#17171a"/>
+    <rect x="132" y="22" width="96" height="196" rx="14" fill="none" stroke="#3b3b42"/>
+    <rect x="144" y="44" width="36" height="5" fill="#EDEDED"/>
+    <rect x="144" y="56" width="58" height="10" fill="#EDEDED"/>
+    <g fill="#4a4a52"><rect x="148" y="140" width="10" height="40"/><rect x="164" y="120" width="10" height="60"/><rect x="196" y="150" width="10" height="30"/></g>
+    <rect x="180" y="100" width="10" height="80" fill="#C8A96A"/>
+    <rect x="144" y="186" width="70" height="1" fill="#3b3b42"/>
+  </svg>
+  <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+    <rect width="360" height="240" fill="#0E0E10"/>
+    <rect x="30" y="24" width="300" height="192" fill="none" stroke="#3b3b42"/>
+    <rect x="44" y="38" width="70" height="4" fill="#4a4a52"/>
+    <g fill="#4a4a52"><rect x="230" y="38" width="20" height="4"/><rect x="258" y="38" width="20" height="4"/><rect x="286" y="38" width="30" height="4"/></g>
+    <text x="44" y="112" font-family="Georgia, serif" font-size="44" fill="#EDEDED">Juan Pedro</text>
+    <text x="104" y="154" font-family="Georgia, serif" font-size="44" fill="#EDEDED">Cardenal</text>
+    <rect x="44" y="182" width="40" height="1" fill="#C8A96A"/>
+    <rect x="200" y="180" width="110" height="4" fill="#4a4a52"/><rect x="200" y="190" width="90" height="4" fill="#4a4a52"/>
+  </svg>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
